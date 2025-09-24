@@ -1,0 +1,18 @@
+.controls {
+	display: grid;
+	gap: 8px;
+}
+
+.controls-row {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 8px;
+	padding: 0 12px;
+}
+
+select {
+	color: var(--text);
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	padding: 10px 12px;
+}

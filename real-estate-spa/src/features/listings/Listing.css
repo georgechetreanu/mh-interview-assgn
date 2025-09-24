@@ -1,0 +1,9 @@
+.list-container {
+	height: calc(100vh - 390px);
+	overflow: auto;
+}
+
+.list-item {
+	display: grid;
+	padding: 12px;
+}
